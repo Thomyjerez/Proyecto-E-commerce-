@@ -1,0 +1,15 @@
+PUT http://localhost:5256/api/productos/3
+Content-Type: application/json
+
+{
+  "id": 3,
+  "nombre": "Pre-Entreno Explosive V2",
+  "descripcion": "Fórmula mejorada sabor manzana verde, energía extrema.",
+  "precio": 19000,
+  "tiendaId": 1
+}
+
+
+### 2. Eliminar un producto por ID
+# Cuidado: Esto va a borrar físicamente el producto de tu base de datos SQL Server
+DELETE http://localhost:5256/api/productos/2

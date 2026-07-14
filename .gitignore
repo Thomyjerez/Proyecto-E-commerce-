@@ -1,0 +1,14 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+.env*.local
+
+# C# / .NET
+bin/
+obj/
+appsettings.Development.json
+*.user
+*.suo
+.vs/
