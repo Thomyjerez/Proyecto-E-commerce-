@@ -16,6 +16,11 @@ export default function AdminPanel() {
     imagenUrl: ''
   });
 
+  const cerrarSesion = () => {
+    document.cookie = "adminAuth=; path=/; max-age=0";
+    window.location.href = "/";
+  };
+
   const cargarProductos = async () => {
     try {
       const res = await fetch('http://localhost:5256/api/tiendas/1/catalogo');
@@ -127,6 +132,12 @@ export default function AdminPanel() {
             <Link href="/" className="bg-gray-800 text-gray-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-700 transition-colors decoration-none">
               Ver Catálogo
             </Link>
+            <button 
+              onClick={cerrarSesion}
+              className="bg-red-600/20 text-red-400 border border-red-500/30 px-4 py-2 rounded-lg text-sm font-medium hover:bg-red-600 hover:text-white transition-all"
+            >
+              Cerrar Sesión
+            </button>
             <button
               onClick={abrirCrear}
               className="bg-green-500 text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-green-600 transition-colors shadow-lg shadow-green-500/30"
