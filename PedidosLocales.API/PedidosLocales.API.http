@@ -1,6 +1,7 @@
-@PedidosLocales.API_HostAddress = http://localhost:5256
+POST http://localhost:5256/api/tiendas
+Content-Type: application/json
 
-GET {{PedidosLocales.API_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
+{
+  "nombre": "Tienda Principal",
+  "direccion": "Calle de Prueba 123" 
+}

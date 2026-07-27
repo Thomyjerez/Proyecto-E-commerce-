@@ -7,6 +7,7 @@ namespace PedidosLocales.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    
     public class ProductosController : ControllerBase
     {
         private readonly ApplicationDbContext _context;
@@ -33,6 +34,14 @@ namespace PedidosLocales.API.Controllers
         }
 
         // GET
+
+        [HttpGet]
+        public async Task<IActionResult> ObtenerProductos()
+        {
+            var productos = await _context.Productos.ToListAsync();
+            return Ok(productos);
+        }
+        
         [HttpGet("{id}")]
         public async Task<IActionResult> ObtenerProducto(int id)
         {

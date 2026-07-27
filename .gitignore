@@ -12,3 +12,10 @@ appsettings.Development.json
 *.user
 *.suo
 .vs/
+
+bin/
+obj/
+appsettings.json
+appsettings.Development.json
+.vs/
+*.user
